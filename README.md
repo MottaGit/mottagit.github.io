@@ -15,9 +15,3 @@ Personal portfolio of Leonardo Motta, Control and Automation Engineer (UFRGS) fr
 - Email: leonardomottars@hotmail.com
 - LinkedIn: https://www.linkedin.com/in/leonardo-motta-lib/
 - Instagram: https://www.instagram.com/motta_dois/
-
-## Credits
-
-- Photo of Porto Alegre during the May 2024 floods: Gustavo Garbino/PMPA, via Wikimedia Commons.
-- SDG icons: United Nations Sustainable Development Goals.
-- Logos belong to their respective organizations.
